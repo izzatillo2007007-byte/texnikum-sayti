@@ -1,0 +1,278 @@
+/* ===== 1. RANGLAR (o'zgaruvchilar) =====
+   Ranglarni bir joyda saqlaymiz. Tungi rejimda faqat shu qiymatlar almashadi. */
+:root {
+    --asosiy: #d8ce5c;
+    --ikkinchi: #b44d12;
+    --sariq: #380fc0;
+    --fon: #998e9d;
+    --fon2: #1a5896;
+    --karta: #87132e;
+    --matn: #333333;
+    --soya: rgba(0, 0, 0, 0.1);
+}
+
+/* Tungi rejim: body ga "tungi" klassi qo'shilganda */
+body.tungi {
+    --asosiy: #140803;
+    --ikkinchi: #a48cc6;
+    --fon: #111827;
+    --fon2: #1f2937;
+    --karta: #06a07c;
+    --matn: #08de61;
+    --soya: rgba(0, 0, 0, 0.5);
+}
+
+/* ===== 2. UMUMIY ===== */
+* { margin: 0; padding: 0; box-sizing: border-box; }
+html { scroll-behavior: smooth; scroll-padding-top: 70px; }
+
+body {
+    font-family: Arial, sans-serif;
+    color: var(--matn);
+    background-color: var(--fon);
+    line-height: 1.6;
+    transition: background-color 0.3s, color 0.3s;
+}
+
+.container { width: 90%; max-width: 1100px; margin: 0 auto; }
+
+/* ===== 3. HEADER ===== */
+header {
+    background-color: var(--asosiy);
+    padding: 14px 0;
+    position: sticky;
+    top: 0;
+    z-index: 100;
+    transition: box-shadow 0.3s;
+}
+header.soyali { box-shadow: 0 4px 15px rgba(0, 0, 0, 0.3); }
+
+.header-ichi { display: flex; justify-content: space-between; align-items: center; }
+
+.logo { color: white; font-size: 22px; font-weight: bold; text-decoration: none; }
+
+nav a {
+    color: white;
+    text-decoration: none;
+    margin-left: 18px;
+    font-weight: bold;
+    padding-bottom: 4px;
+    border-bottom: 2px solid transparent;
+}
+nav a:hover, nav a.faol-havola { color: var(--sariq); border-bottom-color: var(--sariq); }
+
+.header-tugmalar { display: flex; gap: 8px; }
+.header-tugmalar button {
+    background: transparent;
+    border: 1px solid white;
+    color: white;
+    font-size: 18px;
+    padding: 4px 10px;
+    border-radius: 8px;
+    cursor: pointer;
+}
+#burger { display: none; }   /* kompyuterda yashirin */
+
+/* ===== 4. BANNER ===== */
+.banner {
+    background: linear-gradient(135deg, var(--asosiy), var(--ikkinchi));
+    color: white;
+    text-align: center;
+    padding: 110px 0;
+}
+.banner h2 { font-size: 42px; margin-bottom: 15px; }
+#yozuv { color: var(--sariq); }
+#yozuv::after { content: "|"; animation: miltillash 0.8s infinite; }
+@keyframes miltillash { 50% { opacity: 0; } }
+.banner p { font-size: 20px; margin-bottom: 30px; }
+
+.tugma {
+    display: inline-block;
+    background-color: var(--sariq);
+    color: #1e3a8a;
+    padding: 13px 30px;
+    border: none;
+    border-radius: 30px;
+    text-decoration: none;
+    font-weight: bold;
+    font-size: 16px;
+    cursor: pointer;
+    margin: 5px;
+}
+.tugma:hover { background-color: rgb(224, 221, 221); }
+.tugma-oq { background: transparent; color: rgb(175, 18, 196); border: 2px solid white; }
+.tugma-oq:hover { background: white; color: #1e3a8a; }
+
+/* ===== 5. BO'LIMLAR ===== */
+.bolim { padding: 70px 0; }
+.kulrang { background-color: var(--fon2); }
+.sarlavha { text-align: center; font-size: 32px; color: var(--ikkinchi); margin-bottom: 30px; }
+.kichik-sarlavha { text-align: center; margin: 50px 0 20px; color: var(--ikkinchi); }
+.matn { text-align: center; max-width: 700px; margin: 0 auto 30px; }
+
+.qatorlar { display: flex; flex-wrap: wrap; gap: 20px; justify-content: center; }
+
+/* ===== 6. KARTALAR ===== */
+.raqam-karta {
+    background-color: var(--asosiy);
+    color: white;
+    width: 220px;
+    padding: 25px;
+    border-radius: 12px;
+    text-align: center;
+}
+.raqam-karta h3 { font-size: 36px; color: var(--sariq); }
+
+.karta {
+    background-color: var(--karta);
+    width: 245px;
+    padding: 25px;
+    border-radius: 12px;
+    text-align: center;
+    box-shadow: 0 4px 12px var(--soya);
+    transition: transform 0.3s;
+}
+.karta:hover { transform: translateY(-8px); }
+.belgi { font-size: 50px; }
+.karta h3 { color: var(--ikkinchi); margin: 10px 0; }
+.karta span { display: block; margin-top: 12px; color: var(--ikkinchi); font-weight: bold; }
+.karta.berk { display: none; }   /* filtr bilan yashirilganda */
+
+/* Filtr tugmalari */
+.filtr { text-align: center; margin-bottom: 25px; }
+.filtr-tugma {
+    background: var(--karta);
+    color: var(--matn);
+    border: 2px solid var(--ikkinchi);
+    padding: 8px 22px;
+    margin: 4px;
+    border-radius: 25px;
+    cursor: pointer;
+    font-weight: bold;
+}
+.filtr-tugma.faol, .filtr-tugma:hover { background: var(--ikkinchi); color: white; }
+
+/* ===== 7. YANGILIKLAR ===== */
+.yangilik {
+    background: var(--karta);
+    width: 330px;
+    border-radius: 12px;
+    overflow: hidden;
+    box-shadow: 0 4px 12px var(--soya);
+}
+.yangilik-rasm {
+    background: linear-gradient(135deg, var(--ikkinchi), var(--asosiy));
+    font-size: 60px;
+    text-align: center;
+    padding: 30px 0;
+}
+.yangilik-matn { padding: 20px; }
+.yangilik-matn small { color: var(--ikkinchi); font-weight: bold; }
+.yangilik-matn h3 { margin: 6px 0; }
+
+/* ===== 8. SLAYDER ===== */
+.slayder { max-width: 700px; margin: 0 auto; text-align: center; }
+.fikr { display: none; background: var(--karta); padding: 35px; border-radius: 12px; box-shadow: 0 4px 12px var(--soya); font-size: 18px; }
+.fikr.faol-fikr { display: block; animation: paydoBol 0.6s; }
+.fikr b { display: block; margin-top: 15px; color: var(--ikkinchi); }
+.slayder-tugmalar { margin-top: 15px; }
+.slayder-tugmalar button {
+    background: var(--ikkinchi); color: white; border: none;
+    width: 42px; height: 42px; border-radius: 50%; margin: 0 6px; cursor: pointer; font-size: 18px;
+}
+@keyframes paydoBol { from { opacity: 0; } to { opacity: 1; } }
+
+/* ===== 9. QABUL VA SAVOLLAR ===== */
+.qadamlar { max-width: 500px; margin: 0 auto; padding-left: 20px; font-size: 18px; }
+.qadamlar li { margin-bottom: 12px; }
+
+.savollar { max-width: 700px; margin: 0 auto; }
+.savol { background: var(--karta); border-radius: 10px; margin-bottom: 10px; box-shadow: 0 2px 8px var(--soya); overflow: hidden; }
+.savol-tugma {
+    width: 100%; background: none; border: none; color: var(--matn);
+    text-align: left; padding: 16px 20px; font-size: 17px; font-weight: bold;
+    cursor: pointer; display: flex; justify-content: space-between;
+}
+.javob { max-height: 0; overflow: hidden; transition: max-height 0.4s; padding: 0 20px; }
+.savol.ochiq .javob { max-height: 150px; padding-bottom: 16px; }
+
+/* ===== 10. ALOQA ===== */
+.aloqa-ichi { display: flex; flex-wrap: wrap; gap: 25px; justify-content: center; }
+.aloqa-quti {
+    background: var(--karta); width: 100%; max-width: 480px;
+    padding: 30px; border-radius: 12px; box-shadow: 0 4px 12px var(--soya);
+}
+.aloqa-quti p { margin-bottom: 10px; font-size: 17px; }
+
+form input, form textarea {
+    width: 100%; padding: 12px; margin-bottom: 12px;
+    border: 2px solid #cbd5e1; border-radius: 8px; font-size: 16px;
+    background: var(--fon); color: var(--matn); font-family: inherit;
+}
+form input:focus, form textarea:focus { outline: none; border-color: var(--ikkinchi); }
+form input.xato, form textarea.xato { border-color: #ef4444; }
+#forma-natija { font-weight: bold; min-height: 24px; }
+#forma-natija.yaxshi { color: #16a34a; }
+#forma-natija.yomon { color: #ef4444; }
+
+/* ===== 11. FOOTER VA TEPAGA TUGMASI ===== */
+footer { background: var(--asosiy); color: white; text-align: center; padding: 20px 0; }
+
+#tepaga {
+    position: fixed; right: 20px; bottom: 20px;
+    width: 46px; height: 46px; border-radius: 50%;
+    background: var(--sariq); color: #1e3a8a; border: none;
+    font-size: 22px; font-weight: bold; cursor: pointer;
+    display: none; z-index: 99;
+}
+
+/* ===== 12. SKROLLDA PAYDO BO'LISH ANIMATSIYASI ===== */
+.yashirin { opacity: 0; transform: translateY(40px); transition: opacity 0.7s, transform 0.7s; }
+.yashirin.korindi { opacity: 1; transform: translateY(0); }
+
+/* ===== 13. TELEFON UCHUN ===== */
+/* ===== GALEREYA ===== */
+.galereya {
+    display: grid;
+    grid-template-columns: repeat(auto-fit, minmax(200px, 1fr));
+    gap: 15px;
+}
+
+.galereya-element {
+    background: linear-gradient(135deg, var(--ikkinchi), var(--asosiy));
+    font-size: 60px;
+    text-align: center;
+    padding: 50px 0;
+    border-radius: 12px;
+    transition: transform 0.3s;
+}
+
+.galereya-element:hover {
+    transform: scale(1.05);
+}
+/* ===== YANGI BO'LIMLAR ===== */
+#yangi_menyu, #lululi {
+    min-height: 70vh;
+}
+
+.tugma-oq-qora {
+    background: transparent;
+    color: var(--ikkinchi);
+    border: 2px solid var(--ikkinchi);
+}
+.tugma-oq-qora:hover {
+    background: var(--ikkinchi);
+    color: white;
+}
+@media (max-width: 800px) {
+    #burger { display: block; }
+    nav {
+        display: none;
+        position: absolute; top: 100%; left: 0; width: 100%;
+        background: var(--asosiy); flex-direction: column; padding: 10px 0;
+    }
+    nav.ochiq { display: flex; }
+    nav a { margin: 0; padding: 12px 5%; border-bottom: none; }
+    .banner h2 { font-size: 28px; }
+    .banner { padding: 70px 0; }
+}

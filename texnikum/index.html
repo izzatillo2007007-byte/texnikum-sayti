@@ -1,0 +1,310 @@
+<!DOCTYPE html>
+<html lang="uz">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <meta name="description" content="Toshkent Axborot Texnologiyalari Texnikumi rasmiy veb-sayti">
+    <title>Toshkent Axborot Texnologiyalari Texnikumi</title>
+    <link rel="stylesheet" href="css/style.css">
+</head>
+<body>
+
+    <!-- ========== 1. HEADER ========== -->
+    <header id="header">
+        <div class="container header-ichi">
+            <a href="#bosh" class="logo">🎓 IT Texnikum</a>
+
+            <nav id="menyu">
+                <a href="#bosh">Bosh sahifa</a>
+                <a href="#biz-haqimizda">Biz haqimizda</a>
+                <a href="#yonalishlar">Yo'nalishlar</a>
+                <a href="#yangiliklar">Yangiliklar</a>
+                <a href="#qabul">Qabul</a>
+                <a href="#aloqa">Aloqa</a>
+                <a href="#yangi_menyu">yangi_menyu</a>
+                <a href="#lululi">lululu</a>
+            </nav>
+
+            <div class="header-tugmalar">
+                <!-- Tungi/kunduzgi rejim tugmasi -->
+                <button id="rejim-tugma" title="Rejimni almashtirish">🌙</button>
+                <!-- Telefon uchun menyu tugmasi -->
+                <button id="burger" title="Menyu">☰</button>
+            </div>
+        </div>
+    </header>
+
+    <!-- ========== 2. BOSH BANNER ========== -->
+    <section id="bosh" class="banner">
+        <div class="container">
+            <h2>Kelajak kasbini <span id="yozuv"></span></h2>
+            <p>Zamonaviy bilim, amaliy ko'nikma va kafolatlangan ish o'rni.</p>
+            <a href="#qabul" class="tugma">Qabulga yozilish</a>
+            <a href="#yonalishlar" class="tugma tugma-oq">Yo'nalishlar</a>
+        </div>
+    </section>
+
+    <!-- ========== 3. BIZ HAQIMIZDA ========== -->
+    <section id="biz-haqimizda" class="bolim">
+        <div class="container">
+            <h2 class="sarlavha">Biz haqimizda</h2>
+            <p class="matn">
+                Toshkent Axborot Texnologiyalari Texnikumi 2005-yilda tashkil etilgan.
+                Bizda yosh mutaxassislar zamonaviy laboratoriyalarda tajribali
+                o'qituvchilar rahbarligida kasb o'rganadi.
+            </p>
+
+            <!-- Raqamlar (JavaScript bilan sanaladi) -->
+            <div class="qatorlar">
+                <div class="raqam-karta yashirin">
+                    <h3><span class="sanagich" data-son="1500">0</span>+</h3>
+                    <p>Talabalar</p>
+                </div>
+                <div class="raqam-karta yashirin">
+                    <h3><span class="sanagich" data-son="80">0</span>+</h3>
+                    <p>O'qituvchilar</p>
+                </div>
+                <div class="raqam-karta yashirin">
+                    <h3><span class="sanagich" data-son="15">0</span></h3>
+                    <p>Laboratoriya</p>
+                </div>
+                <div class="raqam-karta yashirin">
+                    <h3><span class="sanagich" data-son="95">0</span>%</h3>
+                    <p>Ishga joylashish</p>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- ========== 4. YO'NALISHLAR ========== -->
+    <section id="yonalishlar" class="bolim kulrang">
+        <div class="container">
+            <h2 class="sarlavha">Ta'lim yo'nalishlari</h2>
+
+            <!-- Filtr tugmalari -->
+            <div class="filtr">
+                <button class="filtr-tugma faol" data-filtr="hammasi">Hammasi</button>
+                <button class="filtr-tugma" data-filtr="3">3 yillik</button>
+                <button class="filtr-tugma" data-filtr="2">2 yillik</button>
+            </div>
+
+            <div class="qatorlar" id="yonalish-royxati">
+                <div class="karta yashirin" data-yil="3">
+                    <div class="belgi">💻</div>
+                    <h3>Dasturlash</h3>
+                    <p>Web va mobil ilovalar yaratish: HTML, CSS, JavaScript, Python.</p>
+                    <span>O'qish muddati: 3 yil</span>
+                </div>
+                <div class="karta yashirin" data-yil="3">
+                    <div class="belgi">🌐</div>
+                    <h3>Kompyuter tarmoqlari</h3>
+                    <p>Tarmoqlarni sozlash, serverlar va axborot xavfsizligi.</p>
+                    <span>O'qish muddati: 3 yil</span>
+                </div>
+                <div class="karta yashirin" data-yil="2">
+                    <div class="belgi">🎨</div>
+                    <h3>Grafik dizayn</h3>
+                    <p>Photoshop, Illustrator, logotip va veb-dizayn asoslari.</p>
+                    <span>O'qish muddati: 2 yil</span>
+                </div>
+                <div class="karta yashirin" data-yil="3">
+                    <div class="belgi">⚡</div>
+                    <h3>Elektronika</h3>
+                    <p>Elektron sxemalar, mikrokontrollerlar va avtomatika.</p>
+                    <span>O'qish muddati: 3 yil</span>
+                </div>
+                <div class="karta yashirin" data-yil="2">
+                    <div class="belgi">📊</div>
+                    <h3>Buxgalteriya (IT)</h3>
+                    <p>1C dasturi, Excel va elektron hisob-kitob asoslari.</p>
+                    <span>O'qish muddati: 2 yil</span>
+                </div>
+                <div class="karta yashirin" data-yil="2">
+                    <div class="belgi">🔧</div>
+                    <h3>Kompyuter ustasi</h3>
+                    <p>Kompyuter va telefonlarni ta'mirlash, yig'ish va sozlash.</p>
+                    <span>O'qish muddati: 2 yil</span>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- ========== 5. YANGILIKLAR ========== -->
+    <section id="yangiliklar" class="bolim">
+        <!-- ========== GALEREYA ========== -->
+<section id="galereya" class="bolim kulrang">
+    <div class="container">
+        <h2 class="sarlavha">Galereya</h2>
+        <div class="galereya">
+            <div class="galereya-element yashirin">🏫</div>
+            <div class="galereya-element yashirin">💻</div>
+            <div class="galereya-element yashirin">🔬</div>
+            <div class="galereya-element yashirin">🏆</div>
+            <div class="galereya-element yashirin">📚</div>
+            <div class="galereya-element yashirin">🎓</div>
+        </div>
+    </div>
+</section>
+        <div class="container">
+            <h2 class="sarlavha">So'nggi yangiliklar</h2>
+            <div class="qatorlar">
+                <article class="yangilik yashirin">
+                    <div class="yangilik-rasm">🏆</div>
+                    <div class="yangilik-matn">
+                        <small>12-noyabr, 2026</small>
+                        <h3>Dasturlash olimpiadasida 1-o'rin</h3>
+                        <p>Talabalarimiz respublika olimpiadasida g'olib bo'lishdi.</p>
+                    </div>
+                </article>
+                <article class="yangilik yashirin">
+                    <div class="yangilik-rasm">🖥️</div>
+                    <div class="yangilik-matn">
+                        <small>5-noyabr, 2026</small>
+                        <h3>Yangi kompyuter xonasi ochildi</h3>
+                        <p>30 ta zamonaviy kompyuterli yangi laboratoriya ishga tushdi.</p>
+                    </div>
+                </article>
+                <article class="yangilik yashirin">
+                    <div class="yangilik-rasm">🤝</div>
+                    <div class="yangilik-matn">
+                        <small>28-oktabr, 2026</small>
+                        <h3>IT kompaniyalar bilan hamkorlik</h3>
+                        <p>Bitiruvchilar uchun amaliyot va ish o'rinlari taklif etildi.</p>
+                    </div>
+                </article>
+            </div>
+        </div>
+    </section>
+
+    <!-- ========== 6. FIKRLAR (slayder) ========== -->
+    <section class="bolim kulrang">
+        <div class="container">
+            <h2 class="sarlavha">Talabalar fikri</h2>
+            <div class="slayder">
+                <div class="fikr faol-fikr">
+                    <p>“Bu yerda o'rgangan bilimlarim tufayli birinchi kursdayoq ishlay boshladim.”</p>
+                    <b>— Jasur, Dasturlash</b>
+                </div>
+                <div class="fikr">
+                    <p>“O'qituvchilar juda yaxshi, laboratoriyalar esa zamonaviy.”</p>
+                    <b>— Madina, Grafik dizayn</b>
+                </div>
+                <div class="fikr">
+                    <p>“Tarmoqlar bo'yicha amaliy mashg'ulotlar menga juda ko'p narsa berdi.”</p>
+                    <b>— Bekzod, Tarmoqlar</b>
+                </div>
+                <div class="slayder-tugmalar">
+                    <button id="oldingi">❮</button>
+                    <button id="keyingi">❯</button>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- ========== 7. QABUL ========== -->
+    <section id="qabul" class="bolim">
+        <div class="container">
+            <h2 class="sarlavha">Qabul 2026-2027</h2>
+            <p class="matn">Hujjat topshirish uchun quyidagi qadamlarni bajaring:</p>
+            <ol class="qadamlar">
+                <li>Pasport va attestat nusxasini tayyorlang.</li>
+                <li>3x4 o'lchamdagi 6 ta rasm oling.</li>
+                <li>Texnikumga kelib arizani to'ldiring.</li>
+                <li>Imtihondan o'ting va talaba bo'ling!</li>
+            </ol>
+
+            <!-- Tez-tez beriladigan savollar (akkordeon) -->
+            <h3 class="kichik-sarlavha">Ko'p beriladigan savollar</h3>
+            <div class="savollar">
+                <div class="savol">
+                    <button class="savol-tugma">Qabul qachon boshlanadi? <span>+</span></button>
+                    <div class="javob"><p>Hujjat qabuli 20-iyundan 20-avgustgacha davom etadi.</p></div>
+                </div>
+                <div class="savol">
+                    <button class="savol-tugma">O'qish pullikmi? <span>+</span></button>
+                    <div class="javob"><p>Davlat granti va to'lov-kontrakt asosida o'qish mumkin.</p></div>
+                </div>
+                <div class="savol">
+                    <button class="savol-tugma">Yotoqxona bormi? <span>+</span></button>
+                    <div class="javob"><p>Ha, boshqa shahardan kelgan talabalar uchun yotoqxona mavjud.</p></div>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- ========== 8. ALOQA ========== -->
+    <section id="aloqa" class="bolim kulrang">
+        <!-- ========== YANGI MENYU ========== -->
+<section id="yangi_menyu" class="bolim">
+    <div class="container">
+        <h2 class="sarlavha">Yangi menyu</h2>
+        <p class="matn">Bu yerga o'zingiz xohlagan matnni yozing.</p>
+
+        <!-- Tugmalar -->
+        <div style="text-align:center;">
+            <a href="#qabul" class="tugma">Qabulga o'tish</a>
+            <a href="#aloqa" class="tugma tugma-oq-qora">Aloqa</a>
+            <button id="tugma1" class="tugma">Bosing</button>
+        </div>
+
+        <p id="natija1" class="matn" style="margin-top:20px;"></p>
+    </div>
+</section>
+
+<!-- ========== LULULU ========== -->
+<section id="lululi" class="bolim kulrang">
+    <div class="container">
+        <h2 class="sarlavha">Lululu</h2>
+        <p class="matn">Bu yerga ham matn yozing.</p>
+
+        <div style="text-align:center;">
+            <div style="text-align:center;">
+    <a href="#kot" class="tugma">kot</a>
+    <a href="#pidaraz" class="tugma tugma-oq-qora">pidaraz</a>
+    <button id="tugma1" class="tugma">Bosing</button>
+            </div style ="text-aline:center;">
+            <a href="sen kot" class="tugma">sen kot</a>
+            <button id="tugma1" class="tugma">Bosing</button>
+    <!-- YANGI TUGMA SHU YERGA -->
+    <button id="tugma3" class="tugma">Yangi tugma</button>
+</div>
+
+<p id="natija1" class="matn" style="margin-top:20px;"></p>
+            <button id="tugma2" class="tugma">Rangni o'zgartirish</button>
+            <a href="https://t.me/" target="_blank" class="tugma">Telegram</a>
+        </div>
+    </div>
+</section>
+        <div class="container">
+            <h2 class="sarlavha">Biz bilan bog'laning</h2>
+            <div class="aloqa-ichi">
+                <div class="aloqa-quti">
+                    <p>📍 Toshkent shahri, Chilonzor tumani</p>
+                    <p>📞 +998 71 123 45 67</p>
+                    <p>✉️ info@ittexnikum.uz</p>
+                    <p>🕘 Dushanba - Shanba, 09:00 - 17:00</p>
+                </div>
+
+                <!-- Forma (JavaScript tekshiradi) -->
+                <form id="aloqa-forma" class="aloqa-quti" novalidate>
+                    <input type="text" id="ism" placeholder="Ismingiz">
+                    <input type="tel" id="telefon" placeholder="Telefon: +998901234567">
+                    <textarea id="xabar" rows="4" placeholder="Xabaringiz"></textarea>
+                    <p id="forma-natija"></p>
+                    <button type="submit" class="tugma">Yuborish</button>
+                </form>
+            </div>
+        </div>
+    </section>
+
+    <!-- ========== 9. FOOTER ========== -->
+    <footer>
+        <p>&copy; 2026 Toshkent Axborot Texnologiyalari Texnikumi. Barcha huquqlar himoyalangan.</p>
+    </footer>
+
+    <!-- Tepaga chiqish tugmasi -->
+    <button id="tepaga" title="Tepaga">↑</button>
+
+    <script src="js/script.js"></script>
+</body>
+</html>

@@ -1,0 +1,56 @@
+=====================================================================
+XAMPP VirtualHost sozlash — qo'llanma
+=====================================================================
+
+1-QADAM: C:\xampp\apache\conf\extra\httpd-vhosts.conf faylini oching
+(Notepad yoki VS Code bilan) va FAYL OXIRIGA quyidagini qo'shing:
+
+---------------------------------------------------------------------
+<VirtualHost *:80>
+    DocumentRoot "C:/Users/User/Downloads/mustaqil web/texnikum"
+    ServerName web_mustaqil_talim
+    <Directory "C:/Users/User/Downloads/mustaqil web/texnikum">
+        Options Indexes FollowSymLinks
+        AllowOverride All
+        Require all granted
+    </Directory>
+</VirtualHost>
+---------------------------------------------------------------------
+
+Saqlang (Ctrl+S).
+
+
+2-QADAM: C:\Windows\System32\drivers\etc\hosts faylini
+ADMINISTRATOR huquqi bilan oching:
+  - Notepad'ni toping (Boshlash menyusida "Notepad" deb yozing)
+  - Ustiga o'ng tugmani bosing -> "Run as administrator"
+  - Notepad ichida Fayl -> Ochish -> quyidagi yo'lni yozing:
+    C:\Windows\System32\drivers\etc\hosts
+  - (Fayl turi "All Files" qilib tanlang, aks holda ko'rinmaydi)
+
+FAYL OXIRIGA shu qatorni qo'shing:
+
+---------------------------------------------------------------------
+127.0.0.1    web_mustaqil_talim
+---------------------------------------------------------------------
+
+Saqlang (Ctrl+S).
+
+
+3-QADAM: XAMPP Control Panel'ni oching.
+  - Apache qatorida "Stop" tugmasini bosing
+  - Keyin yana "Start" tugmasini bosing
+
+
+4-QADAM: Brauzerda aniq shu manzilni yozing (muhim: http:// bilan birga):
+
+    http://web_mustaqil_talim/
+
+Saytingiz ochilishi kerak.
+
+
+MUAMMO BO'LSA:
+- "403 Forbidden" chiqsa -> <Directory> qismi to'g'ri yozilganini tekshiring
+- Sayt ochilmasa -> hosts faylga qator to'g'ri qo'shilganini tekshiring
+- Brauzer Google'da qidirib yuborsa -> "http://" ni albatta oldiga yozing
+=====================================================================
